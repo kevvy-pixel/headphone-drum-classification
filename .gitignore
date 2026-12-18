@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+cache/
+runs/
+data/
+split.csv
+*.wav
+*.npy
+*.npz
+*.pt
+*.joblib
